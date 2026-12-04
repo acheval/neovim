@@ -10,7 +10,6 @@ return {
             'coc-json',
             '@yaegassy/coc-ansible',
             'coc-htmldjango',
-            'coc-groovy',
             'coc-sh',
             'coc-sql',
             'coc-toml'
