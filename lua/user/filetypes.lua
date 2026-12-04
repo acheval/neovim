@@ -21,6 +21,7 @@ api.nvim_create_autocmd({
 }, {
     group = "specialFiletypes",
     pattern = {
+      "template.{yml,yaml}",
       "*.gitlab-ci*.{yml,yaml}",
       "*.pre-commit-config*.{yml,yaml}"
     },
