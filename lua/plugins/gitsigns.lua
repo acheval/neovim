@@ -3,9 +3,6 @@ return {
     requires = {
         'nvim-tree/nvim-web-devicons', -- optional, for file icons
     },
-    init = function()
-        require("scrollbar.handlers.gitsigns").setup()
-    end,
     opts = {
         signs = {
             add = {
@@ -27,6 +24,27 @@ return {
               text = '┆'
             },
         },
+        signs_staged = {
+            add = {
+              text = '│'
+            },
+            change = {
+              text = '│'
+            },
+            delete = {
+              text = '_'
+            },
+            topdelete = {
+              text = '‾'
+            },
+            changedelete = {
+              text = '~'
+            },
+            untracked = {
+              text = '┆'
+            },
+        },
+        signs_staged_enable = true,
         signcolumn = true,  -- Toggle with `:Gitsigns toggle_signs`
         numhl = true, -- Toggle with `:Gitsigns toggle_numhl`
         linehl = true, -- Toggle with `:Gitsigns toggle_linehl`
