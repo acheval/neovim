@@ -67,10 +67,10 @@ map('n', '<Leader>tfb', '<cmd>Telescope buffers<cr>')
 map('n', '<Leader>tgb', '<cmd>Telescope git_branches<cr>')
 map('n', '<Leader>tgc', '<cmd>Telescope git_commits<cr>')
 
--- Coc
-map('n', '<Leader>tdi', '<cmd>Telescope coc diagnostics<cr>')
-map('n', '<Leader>tdc', '<cmd>Telescope coc declarations<cr>')
-map('n', '<Leader>tdf', '<cmd>Telescope coc definitions<cr>')
+-- -- Coc
+-- map('n', '<Leader>tdi', '<cmd>Telescope coc diagnostics<cr>')
+-- map('n', '<Leader>tdc', '<cmd>Telescope coc declarations<cr>')
+-- map('n', '<Leader>tdf', '<cmd>Telescope coc definitions<cr>')
 
 -- Misc
 map('n', '<Leader>tfh', '<cmd>Telescope help_tags<cr>')
