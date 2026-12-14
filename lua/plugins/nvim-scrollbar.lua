@@ -1,9 +1,15 @@
 return {
     'petertriho/nvim-scrollbar',
+    dependencies = {
+        "lewis6991/gitsigns.nvim"
+    },
     config = function()
         require("tokyonight.colors").setup()
     end,
     opts = {
+        providers = {
+            gitsigns = true,
+        },
         show = true,
         show_in_active_only = false,
         set_highlights = true,
