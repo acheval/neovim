@@ -4,6 +4,7 @@ return {
         'nvim-lua/plenary.nvim',
         'nvim-treesitter/nvim-treesitter',
         'nvim-tree/nvim-web-devicons',
+        "nvim-telescope/telescope-live-grep-args.nvim",
         -- 'fannheyward/telescope-coc.nvim',
         'kkharji/sqlite.lua',
         -- 'sharkdp/fd', -- External dep required for live-grep 
@@ -11,12 +12,12 @@ return {
     },
     opts = {
        defaults = {
-           vimgrep_arguments = {
-                "--follow",
-                "--hidden",
-                "--glob",
-                "!**/.git/*"
-           },
+           -- vimgrep_arguments = {
+           --      "--follow",
+           --      "--hidden",
+           --      "--glob",
+           --      "!**/.git/*"
+           -- },
            mappings = {
                i = {
                }
@@ -41,6 +42,7 @@ return {
            },
            nerdy = {
            },
+           live_grep_args = {},
        },
     },
 }
