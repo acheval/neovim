@@ -1,10 +1,10 @@
 return {
     'nvim-treesitter/nvim-treesitter-context',
-    config = function()
-        local map = require('functions.remap').map
-        map('n', '[c', function()
+    config = function(_, opts)
+        require("treesitter-context").setup(opts)
+        vim.keymap.set('n', '[c', function()
             require("treesitter-context").go_to_context(vim.v.count1)
-        end)
+        end, { desc = "Jump to context (treesitter-context)" })
         vim.cmd[[hi TreesitterContextBottom gui=underline guisp=Grey]]
         vim.cmd[[hi TreesitterContextLineNumberBottom gui=underline guisp=Grey]]
     end,
