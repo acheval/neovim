@@ -17,19 +17,20 @@ local w = vim.wo -- windows-scoped options
 -- colors
 set.termguicolors = true
 
-set.lazyredraw = true
+set.lazyredraw = false
 
 -- mode lines
 set.modeline = true
 set.modelines = 5
 
 -- syntax
-set.syntax = on 
+cmd.syntax("on")
 
-set.exrc = on
+set.exrc = true
 
--- sign column
+-- sign column & updatetime
 set.signcolumn = "yes"
+set.updatetime = 300
 
 -- enable xml syntax folding
 g['xml_syntax_folding'] = true
