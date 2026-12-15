@@ -83,12 +83,19 @@ set.ignorecase = true
 set.smartcase = true
 set.wrapscan = true
 
--- dirs
+-- dirs (store in state directory ~/.local/state/nvim to keep git repo clean)
+local state_dir = fn.stdpath('state')
+for _, d in ipairs({ 'backup', 'undo', 'swap' }) do
+    local p = state_dir .. '/' .. d
+    if fn.isdirectory(p) == 0 then
+        fn.mkdir(p, 'p')
+    end
+end
 set.backup = true
-set.backupdir = fn.stdpath('config') .. '/backup'
+set.backupdir = state_dir .. '/backup//'
 set.undofile = true
-set.undodir = fn.stdpath('config') .. '/undo'
-set.directory = fn.stdpath('config') .. '/swap'
+set.undodir = state_dir .. '/undo//'
+set.directory = state_dir .. '/swap//'
 
 -- clipboard
 set.clipboard:append('unnamedplus')
