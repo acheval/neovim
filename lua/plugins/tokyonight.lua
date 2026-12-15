@@ -5,8 +5,9 @@ return {
         name = 'tokyonight',
         lazy = false,
         priority = 1000,
-        config = function()
-            vim.cmd([[colorscheme tokyonight]])
+        config = function(_, opts)
+            require("tokyonight").setup(opts)
+            vim.cmd.colorscheme("tokyonight")
         end,
         opts = {
             style = "moon", -- The theme comes in three styles, `storm`, `moon`, a darker variant `night` and `day`
