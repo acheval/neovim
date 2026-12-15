@@ -10,5 +10,16 @@ return {
         vim.lsp.config('*', {
             capabilities = require('blink.cmp').get_lsp_capabilities(),
         })
+        -- Custom config for yaml-language-server (yamlls)
+        vim.lsp.config('yamlls', {
+            settings = {
+                yaml = {
+                    customTags = {
+                        "!reference sequence",
+                    },
+                    validate = true,
+                },
+            },
+        })
     end,
 }
