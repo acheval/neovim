@@ -1,6 +1,6 @@
 return {
     'lewis6991/gitsigns.nvim',
-    requires = {
+    dependencies = {
         'nvim-tree/nvim-web-devicons', -- optional, for file icons
     },
     opts = {
