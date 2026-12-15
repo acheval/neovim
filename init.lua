@@ -1,10 +1,8 @@
-vim = vim
-
 ----------------------
 -- Language options --
 ----------------------
 
-vim.api.nvim_exec('language en_US.utf8', true)
+pcall(vim.cmd.language, 'en_US.utf8')
 
 ----------------------------------
 -- Required plugins and configs --
