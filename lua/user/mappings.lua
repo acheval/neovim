@@ -67,10 +67,17 @@ map('n', '<Leader>tfb', '<cmd>Telescope buffers<cr>')
 map('n', '<Leader>tgb', '<cmd>Telescope git_branches<cr>')
 map('n', '<Leader>tgc', '<cmd>Telescope git_commits<cr>')
 
--- -- Coc
--- map('n', '<Leader>tdi', '<cmd>Telescope coc diagnostics<cr>')
--- map('n', '<Leader>tdc', '<cmd>Telescope coc declarations<cr>')
--- map('n', '<Leader>tdf', '<cmd>Telescope coc definitions<cr>')
+-- Diagnostics & LSP
+map('n', '<Leader>td', '<cmd>Telescope diagnostics bufnr=0<cr>')
+map('n', '<Leader>tD', '<cmd>Telescope diagnostics<cr>')
+map('n', '<Leader>cd', '<cmd>lua vim.diagnostic.open_float()<cr>')
+map('n', '<Leader>ld', '<cmd>lua vim.diagnostic.setloclist()<cr>')
+
+-- Diagnostic Navigation
+map('n', '[d', '<cmd>lua vim.diagnostic.jump({ count = -1, float = true })<cr>')
+map('n', ']d', '<cmd>lua vim.diagnostic.jump({ count = 1, float = true })<cr>')
+map('n', '[e', '<cmd>lua vim.diagnostic.jump({ count = -1, float = true, severity = vim.diagnostic.severity.ERROR })<cr>')
+map('n', ']e', '<cmd>lua vim.diagnostic.jump({ count = 1, float = true, severity = vim.diagnostic.severity.ERROR })<cr>')
 
 -- Misc
 map('n', '<Leader>tfh', '<cmd>Telescope help_tags<cr>')

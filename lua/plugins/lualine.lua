@@ -64,7 +64,6 @@ return {
                     'diagnostics',
                     sources = { 
                         'nvim_diagnostic',
-                        'coc'
                     },
                     sections = {
                         'error',
