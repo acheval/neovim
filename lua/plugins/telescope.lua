@@ -11,12 +11,6 @@ return {
     },
     opts = {
        defaults = {
-           -- vimgrep_arguments = {
-           --      "--follow",
-           --      "--hidden",
-           --      "--glob",
-           --      "!**/.git/*"
-           -- },
            mappings = {
                i = {
                }
@@ -38,4 +32,22 @@ return {
            live_grep_args = {},
        },
     },
+    config = function(_, opts)
+        local telescope = require("telescope")
+        local telescope_config = require("telescope.config")
+
+        -- Clone the default list of vimgrep arguments
+        local vimgrep_arguments = { unpack(telescope_config.values.vimgrep_arguments) }
+
+        -- Search in hidden/dot files and follow symlinks, but ignore .git
+        table.insert(vimgrep_arguments, "--follow")
+        table.insert(vimgrep_arguments, "--hidden")
+        table.insert(vimgrep_arguments, "--glob")
+        table.insert(vimgrep_arguments, "!**/.git/*")
+
+        opts.defaults = opts.defaults or {}
+        opts.defaults.vimgrep_arguments = vimgrep_arguments
+
+        telescope.setup(opts)
+    end,
 }
