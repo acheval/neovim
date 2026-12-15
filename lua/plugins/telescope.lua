@@ -6,8 +6,6 @@ return {
         'nvim-tree/nvim-web-devicons',
         "nvim-telescope/telescope-live-grep-args.nvim",
         'kkharji/sqlite.lua',
-        -- 'sharkdp/fd', -- External dep required for live-grep 
-        -- 'BurntSushi/ripgrep', -- External dep required for live-grep
     },
     opts = {
        defaults = {
