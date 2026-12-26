@@ -9,7 +9,7 @@ pcall(vim.cmd.language, 'en_US.utf8')
 ----------------------------------
 
 -- user config
- 
+
 require('user')
 
 -- user scripts
