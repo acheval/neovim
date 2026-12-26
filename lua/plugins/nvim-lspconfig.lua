@@ -21,5 +21,17 @@ return {
                 },
             },
         })
+        vim.lsp.config('tflint', {
+            filetypes = {
+                "tf",
+                "terraform",
+            },
+        })
+        vim.lsp.config('terraform-ls', {
+            filetypes = {
+                "tf",
+                "terraform",
+            },
+        })
     end,
 }

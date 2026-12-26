@@ -20,6 +20,7 @@ return {
                 "shfmt",
                 "stylua",
                 "terraform-ls",
+                "tflint",
                 "tombi",
                 "yaml-language-server",
             },
