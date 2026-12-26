@@ -13,7 +13,7 @@ return {
 			},
 		},
 		opts = {
-			log_level = vim.log.levels.DEBUG,
+			log_level = vim.log.levels.INFO,
 			formatters_by_ft = {
 				bash = { "shfmt" },
 				html = { "djlint" },
