@@ -62,6 +62,7 @@ map('v', '<Leader>tlg', '<cmd>Telescope live_grep<cr>')
 map('n', '<Leader>tgs', '<cmd>Telescope grep_string<cr>')
 map('v', '<Leader>tgs', '<cmd>Telescope grep_string<cr>')
 map('n', '<Leader>tfb', '<cmd>Telescope buffers<cr>')
+map('n', '<Leader>tu', '<cmd>Telescope undo<cr>')
 
 -- Git
 map('n', '<Leader>tgb', '<cmd>Telescope git_branches<cr>')
