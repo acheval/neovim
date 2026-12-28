@@ -32,6 +32,8 @@ return {
             filetypes = {
                 "tf",
                 "terraform",
+            }
+        })
         -- Custom config for jinja-lsp (jinja_lsp)
         vim.lsp.config('jinja_lsp', {
             filetypes = {
