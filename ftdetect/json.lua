@@ -1,5 +1,5 @@
 vim.filetype.add({
 	pattern = {
-		[".*%.json5"] = "json",
+		["%.json5"] = "json",
 	},
 })

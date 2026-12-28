@@ -1,6 +1,5 @@
--- vim.filetype.add({
--- 	pattern = {
--- 		[".*%.j2"] = "jinja",
--- 		[".*%.ya?ml.j2"] = "jinja",
--- 	},
--- })
+vim.filetype.add({
+	pattern = {
+		[".-%.j2$"] = "jinja",
+	},
+})
