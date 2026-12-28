@@ -2,6 +2,7 @@ return {
     "neovim/nvim-lspconfig",
     event = { "BufReadPre", "BufNewFile" },
     dependencies = {
+        "HiPhish/jinja.vim",
         "mason.nvim",
         "mason-org/mason-lspconfig.nvim",
         "saghen/blink.cmp",
@@ -31,6 +32,17 @@ return {
             filetypes = {
                 "tf",
                 "terraform",
+        -- Custom config for jinja-lsp (jinja_lsp)
+        vim.lsp.config('jinja_lsp', {
+            filetypes = {
+                "yaml.jinja",
+                "sh.jinja"
+            },
+        })
+        -- Custom config for json-language-server (jsonls)
+        vim.lsp.config('jsonls', {
+            filetypes = {
+                "json5",
             },
         })
     end,

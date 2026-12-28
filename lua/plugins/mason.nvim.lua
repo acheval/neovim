@@ -10,6 +10,7 @@ return {
                 "ansible-language-server",
                 "djlint",
                 "gitlab-ci-ls",
+                "jinja_lsp",
                 "jq",
                 "json-lsp",
                 "jsonlint",
